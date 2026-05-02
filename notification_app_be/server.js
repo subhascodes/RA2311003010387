@@ -8,7 +8,7 @@ const app = express();
 
 app.use(cors());
 app.get('/test', (req, res) => {
-  console.log("✅ TEST ROUTE HIT");
+  console.log("TEST ROUTE HIT");
   res.send("OK");
 });
 app.use(express.json());
